@@ -39,7 +39,7 @@
 	},
 	"homepage": "https://github.com/relekang/graphql-rss-parser#readme",
 	"dependencies": {
-		"@apollo/server": "^5.0.0",
+		"@apollo/server": "^6.0.0",
 		"@graphql-tools/schema": "^11.0.0",
 		"@sentry/node": "^11.0.0",
 		"axios": "^1.2.2",
